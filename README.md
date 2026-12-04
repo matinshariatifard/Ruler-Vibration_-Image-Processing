@@ -1,2 +1,2 @@
 # Ruler-Vibration_-Image-Processing
-Enter the relevant video and get the outputs.
+Import the relevant video and get the outputs.
